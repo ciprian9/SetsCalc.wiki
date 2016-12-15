@@ -1,0 +1,3 @@
+# **Set Calculator**
+
+So far I have worked on this project for a while. I am a beginner to programming so there are some bugs present in the code so if anyone has any suggestions I am waiting. The program is self explanatory once you clone it you go to the dist folder and run the .exe from there you can do one operation at a time. If someone could advise on how to do more then one operation at once again please do advise.
